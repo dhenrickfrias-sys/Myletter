@@ -1,0 +1,28 @@
+body{
+  text-align: center;
+}
+
+body{
+  background-color: #F3F3B0;
+}
+
+h1{
+  font-family: cursive;
+}
+
+h2{
+  font-family: Georgia, serif;
+}
+
+h3{
+  font-family: cursive;
+}
+
+button {
+  color: #000000;
+  background-color: #ffdb66;
+  border: 2px solid #d6af00;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
